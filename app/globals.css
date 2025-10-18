@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-accent text-dark font-sans antialiased;
+}
+
+a {
+  @apply text-primary underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  @apply outline-none ring-2 ring-secondary;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #2d6a4f;
+  border-radius: 9999px;
+  border: 3px solid #f1f1f1;
+}
